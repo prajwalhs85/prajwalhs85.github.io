@@ -26,24 +26,26 @@
   </header>
   <main id="main">
     <h1>Privacy Policy</h1>
-    <p><strong>Effective Date:</strong> December 11, 2026 &middot; <strong>Developer:</strong> DG Creations &middot; <strong>Contact:</strong> <a href="mailto:arrvil.help@gmail.com">arrvil.help@gmail.com</a></p>
+    <p><strong>Last updated:</strong> December 15, 2026 &middot; <strong>Developer:</strong> DG Creations &middot; <strong>Contact:</strong> <a href="mailto:arrvil.help@gmail.com">arrvil.help@gmail.com</a></p>
 
     <h2>1. Overview</h2>
     <p>This Privacy Policy explains how <strong>Match &amp; Magic</strong> (<code>com.matchandmagic.game</code>) handles information when you play on Android.</p>
 
     <h2>2. Information &amp; Integrated SDKs</h2>
     <ul>
-      <li><strong>Local Storage:</strong> Game progress, active board checkpoints, preferences (audio/haptics/reduced motion), and local installation/writer identifiers are stored locally on your device using Unity <code>PlayerPrefs</code> and local save files.</li>
-      <li><strong>Google Sign-In &amp; Google Play Games:</strong> Optional sign-in uses Google Credential Manager / Google Play Games Services to authenticate your account. You may also play as a guest without signing in.</li>
-      <li><strong>Unity Authentication &amp; Cloud Save:</strong> When signed in, Unity Gaming Services (Authentication and Cloud Save) stores your game snapshot (levels, coins, stars, achievements, daily rewards, and receipts) so you can restore progress.</li>
-      <li><strong>Advertising &amp; Consent (Google AdMob &amp; UMP):</strong> The app integrates Google Mobile Ads (AdMob) for banner, interstitial, and rewarded ads, and Google User Messaging Platform (UMP) to request and respect advertising consent where required.</li>
+      <li><strong>On your device:</strong> Match &amp; Magic saves your game progress, profile name and appearance, active boards, settings, local identifiers, and any cached sign-in session. This lets you resume play and keep your preferences.</li>
+      <li><strong>Account and sign-in:</strong> If you choose Google sign-in, Google Credential Manager provides an ID token to Unity Authentication. Unity maintains a player ID, the associated sign-in provider when linked, and the session used by the game. Existing anonymous Unity accounts also have a player ID and session. Google Play Games is a separate Google service.</li>
+      <li><strong>Cloud Save:</strong> When you use backup with a linked account, Unity receives your profile and game snapshot, including levels, scores, stars, coins, achievements, and reward records. Unity also receives player and writer identifiers, revision timestamps and synchronization metadata for backups, restore and conflict resolution. When cloud-backed timing is used, the game sends a timing record tied to the authenticated player and installation.</li>
+      <li><strong>Advertising and consent:</strong> Match &amp; Magic integrates Google Mobile Ads and the User Messaging Platform. Google may collect and share IP addresses (which can indicate approximate location), device and account identifiers including advertising ID, app and ad interactions, and diagnostics for advertising, measurement, and fraud prevention. Test builds use sample ads. Use <strong>Settings &gt; Ad privacy</strong> when available to review or change your choices.</li>
     </ul>
 
-    <h2>3. Data Retention &amp; Deletion</h2>
-    <p>Local data remains on your device until you clear app data or uninstall the app. Cloud Save data is retained while your account is active or until a deletion request is processed. See <a href="delete-account.html">Account &amp; Data Deletion</a> for instructions.</p>
+    <h2>3. Retention and deletion</h2>
+    <p>Local progress and account state are kept while you use the app. Use <strong>Settings &gt; Delete Account</strong> or the <a href="delete-account.html">account deletion page</a> to start a request. DG Creations verifies ownership before removing the Unity account and associated Cloud Save data in the environments where that account was used. Your local progression and cached game session remain on each device until you clear app storage there. Follow the instructions in the completion email.</p>
+    <p>If you request deletion, we process your reply email address, player reference, and verification status for verification and fulfillment. The game writes a verification digest to the Unity Cloud Save record for the signed-in player. Unused verification codes expire after seven days. We remove verification records when the request closes and aim to complete requests within 30 calendar days of verifying ownership, subject to any shorter legal deadline. We keep only necessary support case details for up to 90 days after closure unless law requires longer retention. Unity account and cloud-save data are retained while the account is active or until a verified deletion request is processed.</p>
+    <p>Google independently manages Google accounts, Play Games data and advertising records under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. See <a href="https://unity.com/legal/privacy-policy">Unity's Privacy Policy</a> for information about Unity's services.</p>
 
     <h2>4. Target Audience &amp; Regional Consent</h2>
-    <p>Match &amp; Magic is intended for teenagers and adults aged 13+. Where required by regional law or platform policy (including EEA/UK/US state privacy laws and Google Play age-appropriate advertising requirements), Google User Messaging Platform (UMP) manages advertising consent and non-personalized ad delivery.</p>
+    <p>Match &amp; Magic is intended for teenagers and adults aged 13+. Where required by regional law or platform policy (including EEA/UK/US state privacy laws and Google Play age-appropriate advertising requirements), the game uses Google User Messaging Platform (UMP) to present applicable privacy choices and checks its consent state before requesting ads.</p>
 
     <h2>5. Your Privacy Rights &amp; Contact</h2>
     <p>Depending on your region, you may have rights to access, correct, or delete your data, or withdraw advertising consent via UMP/device settings. Contact us at <a href="mailto:arrvil.help@gmail.com">arrvil.help@gmail.com</a>.</p>
