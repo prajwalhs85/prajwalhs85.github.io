@@ -162,8 +162,7 @@ header { position: relative; }
   padding: clamp(0.9rem, 3vw, 1.25rem);
 }
 .contact p { margin: 0 0 0.8rem; }
-.email-address { display: inline-block; overflow-wrap: anywhere; max-width: 100%; }
-.contact-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+.email-address { display: inline-block; overflow-wrap: anywhere; max-width: 100%; user-select: text; }
 .email-action {
   min-height: 44px;
   display: inline-flex;
@@ -171,36 +170,20 @@ header { position: relative; }
   align-items: center;
   border: 1px solid var(--gold);
   border-radius: 8px;
-  padding: 0.45rem 0.85rem;
-  background: var(--surface);
-  color: var(--gold-soft);
+  max-width: 100%;
+  padding: 0.45rem clamp(0.8rem, 3vw, 1rem);
+  background: var(--gold);
+  color: var(--bg);
   text-decoration: none;
   font: inherit;
   font-weight: 600;
   text-align: center;
   cursor: pointer;
 }
-.email-action[hidden], .copy-fallback[hidden] { display: none; }
-.email-action:hover { background: var(--surface-alt); color: var(--text); }
-.email-action-primary { background: var(--gold); color: var(--bg); }
-.email-action-primary:hover { background: var(--gold-soft); color: var(--bg); }
-.contact .copy-status { margin: 0; }
-.copy-status:not(:empty) { padding-top: 0.65rem; }
-.copy-fallback { display: grid; gap: 0.4rem; margin-top: 0.65rem; max-width: 22rem; }
-.copy-fallback input {
-  min-width: 0;
-  min-height: 44px;
-  background: var(--bg);
-  color: var(--text);
-  border: 1px solid var(--gold);
-  border-radius: 6px;
-  padding: 0.45rem;
-  font: inherit;
-}
+.email-action:hover { background: var(--gold-soft); color: var(--bg); }
 .grid { grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
 
 @media (max-width: 480px) {
   .nav-wrap { gap: 0.35rem; }
-  .contact-actions { flex-direction: column; }
-  main { overflow-wrap: anywhere; }
+    main { overflow-wrap: anywhere; }
 }
